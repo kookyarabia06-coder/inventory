@@ -216,11 +216,6 @@ $inventory_res = $mysqli->query("
         font-size: 13px;
         white-space: nowrap;
     }
-    .wrap-cell {
-    white-space: normal !important;  /* allow wrapping */
-    word-break: break-word;          /* break long names */
-    max-width: 200px;                /* optional: control width */
-}
 
 </style>
 <div class="container-fluid mt-4">
